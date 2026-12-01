@@ -1,0 +1,12 @@
+{"meetings": [
+  {"title": "Pilot review with ClientCo", "start": "2026-11-24T13:00:00Z",
+   "attendees": ["Grace Wanjiru", "Ahmed", "Brian Otieno"],
+   "transcript": [
+     {"speaker": "Grace Wanjiru", "start": "00:00:01", "text": "Thanks everyone. Main thing for us is the launch date."},
+     {"speaker": "Ahmed", "start": "00:00:06", "text": "We are targeting 15 January, but it depends on your security review finishing first."},
+     {"speaker": "Grace Wanjiru", "start": "00:00:14", "text": "Fine, so 15 January is a target, not confirmed. Brian, can you own the checklist?"},
+     {"speaker": "Brian Otieno", "start": "00:00:20", "text": "Yes, I will share the integration checklist by Friday."}
+   ]},
+  {"title": "Weekly team sync", "start": "2026-11-18T07:00:00Z", "attendees": ["Ahmed", "Kevin"],
+   "transcript": "Kevin: Office move is next month.\nAhmed: Noted, I'll book the van."}
+]}

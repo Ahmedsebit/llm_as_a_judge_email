@@ -1,0 +1,17 @@
+Subject: Pilot update and next steps
+From: Ahmed <ahmed@example.com>
+To: Grace Wanjiru <grace@clientco.example>
+
+Hi Grace,
+
+Thanks for the time on Tuesday. Quick recap of where we are on the pilot.
+
+The pilot covered 120 clinics and cut claim rejections by 35%.
+We agreed that Brian will share the integration checklist by Friday.
+The production launch is confirmed for 15 January.
+Pricing for the clinic tier stays at KES 6,000 per month.
+
+Let me know if anything is missing.
+
+Best,
+Ahmed

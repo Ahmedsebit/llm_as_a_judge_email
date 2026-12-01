@@ -1,0 +1,150 @@
+{
+  "verdict": "block",
+  "verdict_reasons": [
+    "critical issue present"
+  ],
+  "grounded_claim_rate": 0.5,
+  "claim_counts": {
+    "supported": 2,
+    "contradicted": 1,
+    "not_found": 1,
+    "outdated": 0
+  },
+  "scores": {},
+  "rubric": null,
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The pilot covered 120 clinics and cut claim rejections by 35%.",
+      "type": "number",
+      "label": "contradicted",
+      "evidence_ids": [
+        "DOC1#1"
+      ],
+      "quote": "",
+      "explanation": "Overlapping evidence gives different figures (heuristic).",
+      "confidence": 0.4,
+      "citation_ok": true
+    },
+    {
+      "id": "C2",
+      "text": "We agreed that Brian will share the integration checklist by Friday.",
+      "type": "fact",
+      "label": "supported",
+      "evidence_ids": [
+        "MSG1#1"
+      ],
+      "quote": "",
+      "explanation": "Heuristic token overlap 83%.",
+      "confidence": 0.83,
+      "citation_ok": true
+    },
+    {
+      "id": "C3",
+      "text": "The production launch is confirmed for 15 January.",
+      "type": "number",
+      "label": "not_found",
+      "evidence_ids": [],
+      "quote": "",
+      "explanation": "Heuristic token overlap 40%.",
+      "confidence": 0.4,
+      "citation_ok": true
+    },
+    {
+      "id": "C4",
+      "text": "Pricing for the clinic tier stays at KES 6,000 per month.",
+      "type": "number",
+      "label": "supported",
+      "evidence_ids": [
+        "DOC1#1"
+      ],
+      "quote": "",
+      "explanation": "Heuristic token overlap 78%.",
+      "confidence": 0.78,
+      "citation_ok": true
+    }
+  ],
+  "issues": [
+    {
+      "severity": "critical",
+      "category": "correctness",
+      "text": "C1 contradicted: \"The pilot covered 120 clinics and cut claim rejections by 35%.\" — Overlapping evidence gives different figures (heuristic).",
+      "evidence_ids": [
+        "DOC1#1"
+      ]
+    },
+    {
+      "severity": "major",
+      "category": "groundedness",
+      "check": "number",
+      "text": "Number '120' does not appear anywhere in the grounding data.",
+      "suggested_fix": "Verify the figure against the source or remove it."
+    },
+    {
+      "severity": "major",
+      "category": "groundedness",
+      "text": "C3 not supported by grounding: \"The production launch is confirmed for 15 January.\"",
+      "evidence_ids": []
+    }
+  ],
+  "email": {
+    "subject": "Pilot update and next steps",
+    "from": "Ahmed <ahmed@example.com>",
+    "to": "Grace Wanjiru <grace@clientco.example>",
+    "cc": "",
+    "body": "Hi Grace,\n\nThanks for the time on Tuesday. Quick recap of where we are on the pilot.\n\nThe pilot covered 120 clinics and cut claim rejections by 35%.\nWe agreed that Brian will share the integration checklist by Friday.\nThe production launch is confirmed for 15 January.\nPricing for the clinic tier stays at KES 6,000 per month.\n\nLet me know if anything is missing.\n\nBest,\nAhmed"
+  },
+  "sources": [
+    {
+      "id": "DOC1",
+      "kind": "document",
+      "title": "pilot_report.md",
+      "chars": 243
+    },
+    {
+      "id": "EML1",
+      "kind": "email",
+      "title": "Pilot results",
+      "chars": 307
+    },
+    {
+      "id": "EML2",
+      "kind": "email",
+      "title": "Pricing for next year",
+      "chars": 211
+    },
+    {
+      "id": "EML3",
+      "kind": "email",
+      "title": "Lunch Friday?",
+      "chars": 149
+    },
+    {
+      "id": "MSG1",
+      "kind": "message",
+      "title": "teams_chat.json",
+      "chars": 170
+    },
+    {
+      "id": "MTG1",
+      "kind": "meeting",
+      "title": "Pilot review with ClientCo",
+      "chars": 481
+    },
+    {
+      "id": "MTG2",
+      "kind": "meeting",
+      "title": "Weekly team sync",
+      "chars": 144
+    }
+  ],
+  "mode": "offline-heuristic",
+  "grounding_stats": {
+    "sources": 7,
+    "draft_copies_ignored": 1,
+    "chunks": 7,
+    "emails": 3,
+    "meetings": 2
+  },
+  "usage": null
+}

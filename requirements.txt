@@ -1,0 +1,6 @@
+# Core runs on the Python standard library (3.9+). Optional readers:
+pypdf          # .pdf documents
+python-docx    # .docx documents
+python-pptx    # .pptx documents
+extract-msg    # Outlook .msg files
+pytest         # tests (optional)

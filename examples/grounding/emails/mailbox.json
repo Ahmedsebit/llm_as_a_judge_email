@@ -1,0 +1,10 @@
+[
+  {"subject": "Pilot results", "from": "grace@clientco.example", "to": "ahmed@example.com", "date": "2026-11-20T09:12:00Z",
+   "body": "Hi Ahmed, can you send a short recap after Tuesday's call? Please include the launch date and who owns the integration checklist. Also, can you confirm whether the clinic tier price changes next year?"},
+  {"subject": "Pricing for next year", "from": "finance@example.com", "to": "ahmed@example.com", "date": "2026-11-25T14:30:00Z",
+   "body": "Heads up: from 1 March the clinic tier moves to KES 6,500 per month for new and renewing customers."},
+  {"subject": "Lunch Friday?", "from": "kevin@example.com", "to": "ahmed@example.com", "date": "2026-11-26T08:00:00Z",
+   "body": "Are you free for lunch on Friday at Java House?"},
+  {"subject": "Pilot update and next steps", "from": "ahmed@example.com", "to": "grace@clientco.example", "date": "",
+   "body": "Hi Grace,\n\nThanks for the time on Tuesday. Quick recap of where we are on the pilot.\n\nThe pilot covered 120 clinics and cut claim rejections by 35%."}
+]
